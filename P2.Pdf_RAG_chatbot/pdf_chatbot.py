@@ -14,7 +14,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 # --------------------------------
 
 st.set_page_config(
-    page_title="Local AI Assistant",
+    page_title="CHIT-CHAT PDF Assistant",
     page_icon="🌸",
     layout="wide"
 )
@@ -99,7 +99,7 @@ if "document_name" not in st.session_state:
 # 5. App heading
 # --------------------------------
 
-st.title("🌸 Local AI Assistant")
+st.title("🌸 CHIT-CHAT PDF Assistant")
 st.caption("Upload a PDF and chat with it privately using local AI.")
 
 st.divider()
